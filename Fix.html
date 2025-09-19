@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Biodata Diri</title>
+  <style>
+    body{
+      margin:0;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      background:white;
+      padding:40px 20px;
+      display:flex;
+      justify-content:center;
+    }
+    .container{
+      width:400px;
+    }
+    h1{
+      text-align:center;
+      margin-bottom:10px;
+    }
+    hr{
+      margin-bottom:20px;
+    }
+    .biodata{
+      display:flex;
+      justify-content:space-between;
+      align-items:flex-start;
+      gap:20px;
+    }
+    .data{
+      flex:1;
+    }
+    table{
+      border-collapse:collapse;
+      width:100%;
+    }
+    td{
+      padding:6px 8px;
+      vertical-align:top;
+    }
+    td.label{
+      width:180px;
+      font-weight:bold;
+    }
+    td.separator{
+      width:10px;
+      text-align:center;
+    }
+    .foto{
+      width:400px;
+      height:160px;
+      background:#c40000;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      overflow:hidden;
+    }
+    .foto img{
+      width:25%;
+      height:90%;
+      object-fit:cover;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Biodata Diri</h1>
+    <hr>
+    <div class="biodata">
+      <div class="data">
+        <table>
+          <tr><td class="label">No Absen</td><td class="separator">:</td><td>38</td></tr>
+          <tr><td class="label">Kelas</td><td class="separator">:</td><td>7E</td></tr>
+          <tr><td class="label">Jurusan</td><td class="separator">:</td><td>Teknik Informatika</td></tr>
+          <tr><td class="label">Tempat/Tgl Lahir</td><td class="separator">:</td><td>Denpasar, 14 September 2012</td></tr>
+          <tr><td class="label">Agama</td><td class="separator">:</td><td>Kristen</td></tr>
+          <tr><td class="label">Alamat</td><td class="separator">:</td><td>Jalan Kusuma Bangsa 2 no 11</td></tr>
+          <tr><td class="label">Telepon</td><td class="separator">:</td><td>0881037552704</td></tr>
+        </table>
+      </div>
+      <div class="foto">
+        <img src="foto.jpg" alt="Foto">
+      </div>
+    </div>
+  </div>
+</body>
+</html>
